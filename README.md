@@ -45,7 +45,7 @@ Me apasiona crear soluciones tecnológicas que generen impacto. Actualmente expl
     <td width="50%"><h3 align="center">Pixel Room</h3><p align="center">Proyecto web experimental con una experiencia visual interactiva en base a pixel art.</p><p align="center"><a href="https://pixelroom-nu.vercel.app/">🔗 Ver proyecto</a></p></td>
   </tr>
   <tr>
-    <td width="50%"><h3 align="center">C4 Diagrams</h3><p align="center">Herramienta para crear y visualizar diagramas de arquitectura.</p><p align="center"><a href="https://c4-diagrams.ai.studio">🔗 Ver proyecto</a></p></td>
+    <td width="50%"><h3 align="center">Órbita</h3><p align="center">Aplicación nativa para Windows con una rueda contextual para convertir y procesar archivos desde el Explorador.</p><p align="center"><a href="https://github.com/Silent343/Orbita">🔗 Ver repositorio</a></p></td>
     <td width="50%"><h3 align="center">Commit Ecosystem</h3><p align="center">Visualización interactiva de un ecosistema de commits.</p><p align="center"><a href="https://commit-ecosystem.vercel.app/">🔗 Ver proyecto</a></p></td>
   </tr>
   <tr>
@@ -63,6 +63,7 @@ Me apasiona crear soluciones tecnológicas que generen impacto. Actualmente expl
 - **[Dockflow](https://docflow-web-ten.vercel.app/):** Extractor inteligente de documentos con reglas SUNAT (RUC módulo-11, IGV 18%), validado con facturas reales.
 - **[Smart Drive Finance](https://smart-drive-frontend-beryl.vercel.app/):** Motor de amortización francesa con TCEA/TIR vía Newton-Raphson, ajustado a las reglas del mercado peruano.
 - **[RAG](https://retrieval-augmented-generation.vercel.app):** Aplicación de Retrieval-Augmented Generation para consultar documentos con respuestas basadas en contexto relevante.
+- **[C4 Diagrams](https://c4-diagrams.ai.studio):** Herramienta para crear y visualizar diagramas de arquitectura.
 
 ## 📊 GitHub Stats
 
