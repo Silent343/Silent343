@@ -46,7 +46,7 @@ Me apasiona crear soluciones tecnológicas que generen impacto. Actualmente expl
   </tr>
   <tr>
     <td width="50%"><h3 align="center">Órbita</h3><p align="center">Aplicación nativa para Windows con una rueda contextual para convertir y procesar archivos desde el Explorador.</p><p align="center"><a href="https://github.com/Silent343/Orbita">🔗 Ver repositorio</a></p></td>
-    <td width="50%"><h3 align="center">Commit Ecosystem</h3><p align="center">Visualización interactiva de un ecosistema de commits.</p><p align="center"><a href="https://commit-ecosystem.vercel.app/">🔗 Ver proyecto</a></p></td>
+    <td width="50%"><h3 align="center">Luma</h3><p align="center">Plataforma de comercio electrónico para explorar productos y realizar compras en línea.</p><p align="center"><a href="https://ecommerce-luma.vercel.app/">🔗 Ver proyecto</a></p></td>
   </tr>
   <tr>
     <td width="50%"><h3 align="center">Wedwell</h3><p align="center">Aplicación web para centralizar el seguimiento de bodas y visualizar el avance de su planificación.</p><p align="center"><a href="https://wedwell-lmn.vercel.app/">Ver proyecto</a></p></td>
@@ -66,6 +66,7 @@ Me apasiona crear soluciones tecnológicas que generen impacto. Actualmente expl
 - **[C4 Diagrams](https://c4-diagrams.ai.studio):** Herramienta para crear y visualizar diagramas de arquitectura.
 - **[WhatsApp Chatbot](https://github.com/Silent343/whatsapp-chatbot):** Chatbot para WhatsApp con inteligencia artificial.
 - **[Email Agent](https://github.com/Silent343/email-agent):** Agente de correo con automatizaciones en Google Sheets.
+- **[Commit Ecosystem](https://commit-ecosystem.vercel.app/):** Visualización interactiva de un ecosistema de commits.
 
 ## 📊 GitHub Stats
 
